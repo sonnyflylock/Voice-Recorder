@@ -1,0 +1,78 @@
+[versions]
+#jetbrains
+kotlin = "2.2.21"
+#KSP
+ksp = "2.3.0"
+#Detekt
+detekt = "1.23.8"
+detektCompose = "0.4.27"
+#AndroidX
+androidx-constraintlayout = "2.2.1"
+androidx-documentfile = "1.1.0"
+androidx-swiperefreshlayout = "1.1.0"
+#Eventbus
+eventbus = "3.3.1"
+#Fossify
+#noinspection GradleDependency
+commons = "5.7.2"
+#AudioRecordView
+audiorecordview = "1.0.5"
+#TAndroidLame
+tandroidlame = "1.1"
+#AutofitTextView
+autofittextview = "0.2.1"
+#ONNX Runtime
+onnxruntime = "1.23.2"
+#Whisper JNI
+whisperjni = "1.7.1"
+#Kotlinx Serialization
+kotlinx-serialization-json = "1.7.3"
+#Google Play Services
+play-services-auth = "21.3.0"
+google-api-client-android = "2.7.0"
+google-api-services-drive = "v3-rev20240914-2.0.0"
+#WorkManager
+androidx-work-runtime-ktx = "2.10.0"
+#Gradle
+gradlePlugins-agp = "8.11.1"
+#build
+app-build-compileSDKVersion = "36"
+app-build-targetSDK = "36"
+app-build-minimumSDK = "26"
+app-build-javaVersion = "VERSION_17"
+app-build-kotlinJVMTarget = "17"
+[libraries]
+#AndroidX
+androidx-constraintlayout = { module = "androidx.constraintlayout:constraintlayout", version.ref = "androidx-constraintlayout" }
+androidx-documentfile = { module = "androidx.documentfile:documentfile", version.ref = "androidx-documentfile" }
+androidx-swiperefreshlayout = { module = "androidx.swiperefreshlayout:swiperefreshlayout", version.ref = "androidx-swiperefreshlayout" }
+#Compose
+compose-detekt = { module = "io.nlopez.compose.rules:detekt", version.ref = "detektCompose" }
+#Fossify
+fossify-commons = { module = "org.fossify:commons", version.ref = "commons" }
+#EventBus
+eventbus = { module = "org.greenrobot:eventbus", version.ref = "eventbus" }
+#AudioRecordView
+audiorecordview = { module = "com.github.Armen101:AudioRecordView", version.ref = "audiorecordview" }
+#TAndroidLame
+tandroidlame = { module = "com.github.naman14:TAndroidLame", version.ref = "tandroidlame" }
+#AutofitTextView
+autofittextview = { module = "me.grantland:autofittextview", version.ref = "autofittextview" }
+#ONNX Runtime
+onnxruntime-android = { module = "com.microsoft.onnxruntime:onnxruntime-android", version.ref = "onnxruntime" }
+#Whisper JNI
+whisperjni = { module = "io.github.givimad:whisper-jni", version.ref = "whisperjni" }
+#Kotlinx Serialization
+kotlinx-serialization-json = { module = "org.jetbrains.kotlinx:kotlinx-serialization-json", version.ref = "kotlinx-serialization-json" }
+#Google Play Services
+play-services-auth = { module = "com.google.android.gms:play-services-auth", version.ref = "play-services-auth" }
+google-api-client-android = { module = "com.google.api-client:google-api-client-android", version.ref = "google-api-client-android" }
+google-api-services-drive = { module = "com.google.apis:google-api-services-drive", version.ref = "google-api-services-drive" }
+#WorkManager
+androidx-work-runtime-ktx = { module = "androidx.work:work-runtime-ktx", version.ref = "androidx-work-runtime-ktx" }
+[plugins]
+android = { id = "com.android.application", version.ref = "gradlePlugins-agp" }
+kotlinAndroid = { id = "org.jetbrains.kotlin.android", version.ref = "kotlin" }
+kotlinSerialization = { id = "org.jetbrains.kotlin.plugin.serialization", version.ref = "kotlin" }
+ksp = { id = "com.google.devtools.ksp", version.ref = "ksp" }
+detekt = { id = "io.gitlab.arturbosch.detekt", version.ref = "detekt" }
